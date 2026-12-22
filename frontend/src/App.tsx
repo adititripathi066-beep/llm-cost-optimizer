@@ -36,7 +36,7 @@ import {
 
 import './App.css'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'https://meterline-backend-a7v1.onrender.com'
 
 const chartData = [
   { month: 'Jul', cost: 420 },
